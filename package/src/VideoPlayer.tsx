@@ -9,12 +9,12 @@ import React, {
 } from "react";
 import type Hls from "hls.js";
 import type { Level } from "hls.js";
-import { formatTime, playbackRateOptions } from "./lib/utils";
-import Select from "./components/Select";
-import Dropdown from "./components/Dropdown";
-import { useInView } from "./lib/useInView";
+import { formatTime, playbackRateOptions } from "./lib/utils.js";
+import Select from "./components/Select.js";
+import Dropdown from "./components/Dropdown.js";
+import { useInView } from "./lib/useInView.js";
 import "./video-audio-player.css";
-import { updateRangeBackground } from "./lib/utils";
+import { updateRangeBackground } from "./lib/utils.js";
 
 export type preload = "auto" | "metadata" | "none" | "";
 export type VideoControlOptionsToRemove =

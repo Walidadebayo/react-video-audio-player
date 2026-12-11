@@ -1,6 +1,6 @@
 {
   "name": "react-video-audio-player",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "description": "React Video Audio Player is a lightweight, customisable React video player and React audio player that supports video, audio, and streaming playback. Perfect for building modern media applications.",
   "license": "MIT",
   "author": {
@@ -74,7 +74,7 @@
   "homepage": "https://react-video-audio-player.vercel.app",
   "scripts": {
     "test": "tsc --project tsconfig.test.json && jest",
-    "build": "tsc && npm run build:css && rollup -c",
+    "build": "tsc && npm run build:css && rollup -c && node scripts/clean-dts.js",
     "build:css": "tailwindcss -i ./src/video-audio-player.css -o ./dist/video-audio-player.css -m"
   },
   "peerDependencies": {

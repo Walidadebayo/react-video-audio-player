@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { VideoPlayer, AudioPlayer } from "@/package/src";
+import { VideoPlayer, AudioPlayer } from "@/package/dist";
 import {
   ArrowRight,
   Bookmark,

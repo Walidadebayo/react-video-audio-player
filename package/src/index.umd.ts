@@ -1,7 +1,7 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import AudioPlayer, { AudioPlayerProps } from './AudioPlayer';
-import VideoPlayer, { VideoPlayerProps } from './VideoPlayer';
+import AudioPlayer, { AudioPlayerProps } from './AudioPlayer.js';
+import VideoPlayer, { VideoPlayerProps } from './VideoPlayer.js';
 
 declare global {
     interface Window {

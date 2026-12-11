@@ -9,7 +9,7 @@ import {
   VideoPlayerProps,
   AudioControlOptionsToRemove,
   AudioPlayerProps,
-} from "@/package/src";
+} from "@/package/dist";
 import { Button } from "@/components/ui/button";
 import {
   Card,

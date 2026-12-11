@@ -11,12 +11,12 @@ import type WaveSurfer from "wavesurfer.js";
 import type { WaveSurferOptions } from "wavesurfer.js";
 import type Hls from "hls.js";
 import type { Level } from "hls.js";
-import { formatTime, playbackRateOptions } from "./lib/utils";
-import { updateRangeBackground } from "./lib/utils";
-import { useInView } from "./lib/useInView";
- import Select from "./components/Select";
-import Dropdown from "./components/Dropdown";
-import { Chapter, PlaylistConfig } from "./VideoPlayer";
+import { formatTime, playbackRateOptions } from "./lib/utils.js";
+import { updateRangeBackground } from "./lib/utils.js";
+import { useInView } from "./lib/useInView.js";
+import Select from "./components/Select.js";
+import Dropdown from "./components/Dropdown.js";
+import { Chapter, PlaylistConfig } from "./VideoPlayer.js";
 import "./video-audio-player.css";
 
 export type AudioControlOptionsToRemove =
